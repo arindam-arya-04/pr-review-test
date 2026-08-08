@@ -15,4 +15,7 @@ public class Calculator {
     public boolean isEven(int number) {
         return number % 2 == 0;
     }
+    public int sumOfThree(int a,int b,int c){
+        return a + b + c;
+    }
 }
