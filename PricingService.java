@@ -5,7 +5,7 @@ public class PricingService {
 
     private final Map<String, Double> priceList = new HashMap<>();
 
-    public void setPrice(String productId, double price) {
+    public void setPrice(String productId, double price,double discount) {
         priceList.put(productId, price);
     }
 
