@@ -15,4 +15,12 @@ public class Calculator {
     public boolean isEven(int number) {
         return number % 2 == 0;
     }
+    public int average(int[] numbers) {
+        int sum = 0;
+        for (int i = 0; i <= numbers.length; i++) {  // Bug: off-by-one, should be 
+            sum += numbers[i];
+        }
+        return sum / numbers.length;  // Bug: crashes on empty array
+    }
 }
+
