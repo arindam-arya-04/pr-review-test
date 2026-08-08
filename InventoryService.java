@@ -9,7 +9,7 @@ public class InventoryService {
         return stock.getOrDefault(productId, 0) >= quantity;
     }
 
-    public void reduceStock(String productId, int quantity) {
+    public void decrementStock(String productId, int quantity) {
         int current = stock.getOrDefault(productId, 0);
         stock.put(productId, current - quantity);
     }
