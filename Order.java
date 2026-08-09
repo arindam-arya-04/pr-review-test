@@ -13,4 +13,7 @@ public class Order {
     public String getProductId() { return productId; }
     public int getQuantity() { return quantity; }
     public double getTotal() { return total; }
+    public int getSum(){
+        return productId + total;
+    }
 }
